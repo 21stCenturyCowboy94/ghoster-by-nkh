@@ -8,6 +8,13 @@ body {
     align-items: center;
     background-color: white;
     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    border-radius: 25px;
+}
+
+.menu-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .logo {
@@ -36,6 +43,7 @@ body {
     display: flex;
     flex-direction: column-reverse;
     align-items: center;
+    padding-bottom: 10px;
 }
 
 .band-video {
@@ -43,6 +51,55 @@ body {
     flex-direction: column;
     align-items: center;
     max-width: 75%;
+    border-radius: 25px;
+    border: solid;
+    border-color: white;
+    border-width: 8px;
+}
+
+.paragraph {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    border: solid;
+    border-radius: 25px;
+    margin-left: 70px;
+    margin-right: 70px;
+    padding: 25px;
+    color: white;
+    font-size: x-large;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.member-list {
+    border: solid;
+    border-radius: 25px;
+    border-color: white;
+    margin-left: 410px;
+    margin-right: 410px;
+}
+
+
+.our-members {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    color: white;
+    font-size: x-large;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.band-members {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: white;
+}
+
+.member {
+    color: white;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
 }
 
 .credit-area {
